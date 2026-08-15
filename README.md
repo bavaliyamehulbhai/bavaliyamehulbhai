@@ -274,9 +274,17 @@ Currently, I'm strengthening my skills in **Data Structures & Algorithms, System
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bavaliyamehulbhai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
+<img 
+  src="https://github-readme-stats.vercel.app/api?username=bavaliyamehulbhai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" 
+  height="180"
+  alt="Mehul's GitHub Stats"
+/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bavaliyamehulbhai&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+<img 
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=bavaliyamehulbhai&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" 
+  height="180"
+  alt="Top Languages"
+/>
 
 </div>
 
@@ -284,7 +292,10 @@ Currently, I'm strengthening my skills in **Data Structures & Algorithms, System
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=bavaliyamehulbhai&theme=tokyonight&hide_border=true" />
+<img 
+  src="https://streak-stats.demolab.com?user=bavaliyamehulbhai&theme=tokyonight&hide_border=true" 
+  alt="GitHub Streak"
+/>
 
 </div>
 
@@ -292,7 +303,11 @@ Currently, I'm strengthening my skills in **Data Structures & Algorithms, System
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bavaliyamehulbhai&theme=tokyo-night&hide_border=true" width="95%" />
+<img 
+  src="https://github-readme-activity-graph.vercel.app/graph?username=bavaliyamehulbhai&theme=tokyo-night&hide_border=true&area=true" 
+  width="95%"
+  alt="GitHub Contribution Activity"
+/>
 
 </div>
 
