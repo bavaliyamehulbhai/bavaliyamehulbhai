@@ -45,7 +45,7 @@ My work spans the full development lifecycle — responsive front-end interfaces
 | 🎓 Degree | B.Tech, Information Technology |
 | 🏫 University | Gandhinagar University |
 | 📅 Graduation | 2027 |
-| 📈 CGPA | 8.5 / 10 |
+| 📈 CGPA | 7.5 / 10 |
 
 </td>
 <td width="50%" valign="top">
